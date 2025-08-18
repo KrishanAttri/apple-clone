@@ -1,0 +1,690 @@
+* {
+  box-sizing: border-box;
+}
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+
+body{
+    box-sizing: border-box;
+    /* margin: 0px;
+    padding: 0px; */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 40px;
+  padding: 8px 0px;
+  
+}
+.class{
+  text-decoration: none;
+  color: black;
+ font-size: 12px;
+  
+}
+.logo img {
+  height: 30px;  /* adjust as needed */
+  width: auto;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+/* ############################==== BELOW NAVBAR ############################################## */
+
+ .box {
+  position: relative; /* base for layering */
+  width: 100%;
+  height: 80vh;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+/* Background image */
+.image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+/* Content div layered on top */
+.krishan {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  
+  display: flex;
+  flex-direction: column;
+  
+  align-items: center;
+  text-align: center;
+
+  color: white; /* assume white text for contrast */
+  /* optional overlay */
+}
+
+/* Text styling */
+.heading {
+  font-size: 60px;
+  margin-bottom: 0px;
+  color: black;
+  font-weight: 100px;
+}
+
+.krishan h2 {
+  font-weight: 500;
+  margin-bottom: 5px;
+  margin-top: 5px;
+  color: black;
+}
+.link-wrapper {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 0px;
+}
+
+.link {
+  text-decoration: none;
+  background-color: #0071E3;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 40px;
+  margin: 0px;
+}
+
+.link1 {
+  text-decoration: none;
+  border: 2px solid #0071E3;
+  color: #0071E3;
+  padding: 12px 24px;
+  border-radius: 40px;
+  margin: 10px;
+}
+
+.link1:hover {
+  background-color: #0071E3;
+  color: white;
+}
+
+.hii {
+  color: #ef4a09;
+  font-size: 18px;
+  padding-top: 5px;
+  padding-bottom: 10px;
+  margin: 0;
+}
+
+
+
+  /* ===============================  2nd PAGE ============= */
+
+ .hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 600px;
+    margin-bottom: 10px;
+    background-color: #F4F3F4;
+    margin-bottom: 10px;
+ }
+  .paragraph{
+    background-color: #0071E3;
+    padding: 15px;
+    border-radius: 30px;
+    color: white;
+    margin-top: 0px;
+    margin: 3px;
+    gap: 10px;
+  }
+  .ji{
+    border: 2px solid #0071E3;
+    color: #0071E3;
+    text-decoration: none;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 20px;
+  }
+  .ji:hover{
+    background-color: #0071E3;
+    color: white;
+  }
+  
+/* For sections like box, macbook-page, hero */
+
+
+
+
+     /* ============= 3rd landing page-============== */
+
+ .macbook-page{
+  position: relative;
+    height: 80vh;
+    overflow: visible;
+    margin-bottom: 10px;
+ }
+.macbook{
+  object-fit: cover;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    opacity: 1;
+    z-index: 1;
+}
+.newdiv{
+  display: flex;
+  flex-direction: column;
+  /* flex-wrap: nowrap; */
+  /* justify-content: center; */
+  align-items: center;
+  text-align: center;
+  z-index: 2;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  /* border: 3px solid red; */
+}
+.newdiv {
+  z-index: 2;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.btn-container {
+  display: flex;
+  gap: 30px; /* spacing between buttons */
+  margin-top: 0px;
+}
+.macbook-heading{
+  margin:25px;
+  /* padding: 0px; */
+  font-size: 50px;
+}
+.macbook-heading1{
+  margin: 7px;
+  /* padding: 0px; */
+  font-size: 30px;
+}
+.macbook-heading2{
+  margin: 5px;
+  /* padding: 0px; */
+  font-size: 25px;
+}
+.macbook-heading3{
+  margin-top: 270px;
+  /* padding: 0px; */
+  font-size: 25px;
+  color: #F44E26;
+}
+.macbook-btn1{
+  text-decoration: none;
+  background-color: #0071E3;
+  padding: 10px;
+  border-radius: 20px;
+  color: white;
+}
+.macbook-btn2{
+  text-decoration: none;
+  border: 2px solid #0071E3;
+  padding: 10px;
+  border-radius: 20px;
+  color: #0071E3;
+}
+.macbook-btn2:hover{
+  text-decoration: none;
+  background-color:  #0071E3;
+ 
+  border-radius: 20px;
+  color: white;
+}
+
+/* ======================== page 4================= */
+/* .half-div1{
+  position: relative;
+  min-height :70vh ;
+} */
+
+.ipad-oldman{
+  /* border: 3px solid red; */
+  display: flex;
+  padding-left:10px;
+  
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.the-page{
+  min-height: 80vh; 
+  width:48.5vw ;
+  /* border: 3px solid blue; */
+  /* border: 3px solid red; */
+  position: relative;
+  overflow: hidden;
+}
+.ipad-image{
+  height: 80vh;
+  width: 48.5vw;
+  z-index: 1;
+  object-fit: cover;
+}
+.ipad-detail{
+  position: absolute;
+  top: 0;
+   height: 100%;
+   width: 100%; 
+  z-index: 2;
+  color: white;
+  
+  display: flex;
+  flex-direction:column ;
+  justify-content: baseline;
+ align-items: center;
+}
+.ipad-heading1{
+  font-size: 35px;
+}
+.ipad-heading2{
+  font-size: 20px;
+}
+.ipad-link{
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+.ipad-link1{
+  text-decoration: none;
+  background-color: #0071E3;
+  color: white;
+  padding: 15px;
+  border-radius: 20px;
+}
+.ipad-link2{
+  text-decoration: none;
+  color: #0071E3;
+  border: 2px solid #0071E3 ;
+  padding: 15px;
+  border-radius: 20px;
+}
+.ipad-link2:hover{
+  color: white;
+  background-color:  #0071E3 ;
+}
+.ipad-link3{
+  color: rgb(231, 22, 22);
+}
+/* ==============OLD MAN IMAGE ============================*/
+
+.oldman{
+  min-height:80vh ;
+  position: relative;
+  width: 48.5vw;
+  overflow: hidden;
+  /* border: 3px solid red; */
+  
+}
+.oldman-image{
+  width:48.5vw;
+  height: 80vh;
+  z-index: 1;
+  object-fit: cover;
+}
+.oldman-detail{
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+ 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+.oldman-heading1{
+  font-size: 45px;
+  margin: 0px ;
+}
+.oldman-heading2{
+  font-size: 20px;
+ 
+}
+.oldman-link{
+  display: flex;
+  flex-direction: row;
+ gap: 20px;
+}
+.oldman-link1{
+  text-decoration: none;
+  background-color: #0071E3;
+  color: white;
+  padding: 15px;
+  border-radius: 20px;
+}
+.oldman-link2{
+  text-decoration: none;
+  border:2px solid #0071E3 ;
+ color: white;
+  padding: 15px;
+  border-radius: 20px;
+}
+.oldman-link2:hover{
+  background-color:#0071E3;
+}
+/* 
+   === PAGE 5 IMAGE OVERLAY IN SECTION ==== */
+
+.bluetooth-watch{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 100%;
+  height: 100%;
+  padding-left: 10px;
+  margin-bottom: 10px;
+  /* flex-direction: row-reverse; */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+.bluetooth,
+.watch {
+  width: calc(50% - 5px);
+}
+
+.bluetooth-image,
+.watch-image {
+  width: 100%;
+}
+.bluetooth{
+min-height: 80vh;
+width: 48.5vw;
+position: relative;
+ overflow: hidden;
+ /* border: 5px solid red; */
+ box-sizing: border-box;
+}
+.bluetooth-image{
+  width: 48.5vw;
+  height: 80vh;
+  z-index: 1;
+  object-fit: cover;
+ /* position: absolute; */
+ /* top: 0;
+ left: 0; */
+ z-index: 1;
+ 
+}
+.bluetooth-detail{
+  z-index: 2;
+  color: white;
+  position: absolute;
+  top: 350px;
+  width: 100% ;
+  display: flex;
+  flex-direction: column;
+
+ justify-content:  baseline;
+ align-items: center;
+ text-align: center;
+}
+.bluetooth-heading1{
+  margin: 0px;
+}
+.bluetooth-heading2{
+  font-size: 19px;
+}
+.bluetooth-link{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+.bluetooth-link1{
+  text-decoration: none;
+  color: white;
+  background-color: #0071E3;
+  padding: 15px;
+  border-radius:20px;
+
+}
+.bluetooth-link2{
+  text-decoration: none;
+  color: #0071E3;
+  border: 2px solid #0071E3;
+  padding:15px;
+  border-radius: 20px;
+}
+.bluetooth-link2:hover{
+  background-color: #0071E3;
+  color: white;
+}
+
+
+/* ================= watch page============ */
+.watch{
+  /* border: 3px solid red; */
+  position:relative;
+  min-height: 80vh;
+  width: 48.5vw;
+
+  overflow: hidden;
+}
+.watch-image{
+   height: 80vh;
+   width: 48.5vw;
+   z-index: 1;
+   object-fit: cover;
+}
+.watch-detail{
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.watch-heading1{
+  font-size: 40px;
+  margin: 0px;
+}
+.watch-heading2{
+  font-size: 20px;
+  margin: 15px;
+}
+.watch-heading3{
+  margin: 0px;
+}
+.watch-link{
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+}
+.watch-link1{
+  text-decoration: none;
+  background-color: #0071E3;
+  padding: 15px;
+  border-radius: 20px;
+  color: white;
+}
+.watch-link2{
+  text-decoration: none;
+  border: #0071E3 2px solid ;
+  color: #0071E3;
+  padding:15px;
+  border-radius: 20px;
+
+}
+.watch-link2:hover{
+  background-color:#0071E3 ;
+  color: white;
+}
+
+  /* PAGE 6 WITH 3RD OVERLAY AND FINAL  */
+
+.iphone-tab{
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  height: 100%;
+  /* border: 2px solid red; */
+  padding-right: 10px;
+  margin-bottom: 20px;
+}
+
+.iphone{
+  min-height: 80vh;
+   width: 49vw;
+   overflow: hidden;
+   position: relative;
+   padding-left: 10px;
+   /* border: 3px solid red; */
+}
+.iphone-image{
+  height: 80vh;
+  width: 49vw;
+  height:100%;
+  position: relative;
+  z-index: 1;
+
+}
+.iphone-detail{
+   position: absolute;
+   top: 0;
+   left: 25%;
+   height: 100%;
+   display: flex;
+   flex-direction: column;
+   /* justify-content: center; */
+   align-items: center;
+   text-align: center;
+   z-index: 3;
+}
+.iphone-heading1{
+  font-size: 40px;
+  margin: 0px;
+}
+.iphone-link1{
+  text-decoration: none;
+  color: white;
+  background-color: #0071E3;
+  padding: 15px;
+  border-radius: 20px;
+  display: flex;
+}
+
+/* 2ND IMAGE OF 3RD OVERLAY */
+.tab{
+  position: relative;
+  min-height: 80vh;
+  width: 49vw;
+  overflow: hidden;
+  padding-left: 10px;
+}
+.tab-image{
+  height: 80vh;
+  width: 49vw;
+  object-fit: cover;
+  position: relative;
+  z-index: 1;
+}
+.tab-detail{
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 100%;
+ z-index: 3;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.tab-heading1{
+  font-size: 40px;
+  margin: 0px;
+}
+.tab-link{
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+
+}
+.tab-link1{
+  text-decoration: none;
+  background-color: #0071E3;
+  color: white;
+  padding: 15px;
+  border-radius: 20px;
+}
+.tab-link2{
+  text-decoration: none;
+  color: #0071E3;
+  border: #0071E3 2px solid;
+  padding: 15px;
+  border-radius: 20px;
+}
+.tab-link2:hover{
+  background-color: #0071E3;
+  color: white;
+}
+
+/* ====== LAST / PARGRAPH PHASE========== */
+
+.last-page{
+  padding: 10px 250px;
+  background-color:#F5F5F7 ;
+ 
+}
+
+.phase1{
+  font-size: 12px;
+  font-weight: 100;
+  color: rgb(86, 85, 85);
+   border-bottom: black 2px solid ;
+}
+
+  
